@@ -1,0 +1,90 @@
+GFC FINANCIAL CHATBOT - TEST RESULTS
+======================================================================
+
+TEST 1
+Query: Hello
+Response: Hello! I'm your AI Financial Assistant for GFC. I can help you analyze financial data for Microsoft, Tesla, and Apple. Ask me about revenue, net income, cash flow, or assets for any of these companies. Type 'help' to see all available queries.
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 2
+Query: What is the total revenue for Microsoft?
+Response: The total revenue for Microsoft in 2025 is $281,724M.
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 3
+Query: How has net income changed for Tesla last year?
+Response: The net income for Tesla has decreased by $3,297M (-46.5%) from 2024 to 2025. It went from $7,091M to $3,794M.
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 4
+Query: What is Apple's revenue growth?
+Response: The total revenue for Apple in 2025 is $416,161M.
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 5
+Query: Show me Microsoft's financial health
+Response: Microsoft's financial position in 2025:
+• Total Assets: $619,003M
+• Total Liabilities: $275,524M
+• Shareholders' Equity: $343,479M
+• Debt-to-Asset Ratio: 44.5%
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 6
+Query: What is Tesla's cash flow?
+Response: Tesla's cash flow from operating activities in 2025 is $14,747M. This represents a 15.6% operating cash flow margin.
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 7
+Query: Compare all companies
+Response: Financial Comparison of All Companies (Latest Year):
+
+MICROSOFT:
+  Revenue: $281,724M
+  Net Income: $101,832M
+  Cash Flow: $136,162M
+
+TESLA:
+  Revenue: $94,827M
+  Net Income: $3,794M
+  Cash Flow: $14,747M
+
+APPLE:
+  Revenue: $416,161M
+  Net Income: $112,010M
+  Cash Flow: $111,482M
+
+
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 8
+Query: What are Apple's assets?
+Response: Apple's financial position in 2025:
+• Total Assets: $359,241M
+• Total Liabilities: $285,508M
+• Shareholders' Equity: $73,733M
+• Debt-to-Asset Ratio: 79.5%
+Status: ✓ Success
+----------------------------------------------------------------------
+
+TEST 9
+Query: Show me invalid query test
+Response: I'm sorry, I don't understand that query. I can help you with:
+• Total revenue for a company
+• Net income changes
+• Revenue growth
+• Assets and financial health
+• Cash flow information
+• Company comparisons
+
+Please try asking about Microsoft, Tesla, or Apple. Type 'help' for example queries.
+Status: ✓ Success
+----------------------------------------------------------------------
+
